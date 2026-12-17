@@ -95,37 +95,14 @@ form button{width:100%;border:0;cursor:pointer;font:inherit}
 
 <section id="cadastro"><div class="wrap">
 <h2>Cadastro de afiliado</h2>
-<p>Preencha e envie — o formulário abre seu e-mail com os dados prontos para enviar à nossa equipe. Respondemos pelo e-mail informado.</p>
-<form id="form-afiliado">
-<label for="nome">Nome completo</label>
-<input type="text" id="nome" required autocomplete="name">
-<label for="email">E-mail</label>
-<input type="email" id="email" required autocomplete="email">
-<label for="canal">Onde você vai divulgar? (links dos canais)</label>
-<textarea id="canal" rows="3" required placeholder="Ex.: instagram.com/seuperfil, youtube.com/@seucanal"></textarea>
-<label for="publico">Quem é seu público?</label>
-<textarea id="publico" rows="2" placeholder="Ex.: concurseiros de nível técnico, ~5 mil seguidores"></textarea>
-<label class="check"><input type="checkbox" id="aceite" required><span>Li e aceito as regras acima, incluindo #publi obrigatório, proibição de prometer aprovação e de auto-compra.</span></label>
-<button class="btn" type="submit">Enviar cadastro por e-mail</button>
-<p class="note">Não pedimos CPF nem chave Pix neste formulário — só depois da aprovação.</p>
-</form>
+<p>Preencha o formulário de cadastro (leva menos de 1 minuto). Respondemos pelo e-mail informado.</p>
+<a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfna2Vf3ErWuPZ2uL4iFrGpqWv6Ve-CfnQO5rZjyRL6rQyU-A/viewform" target="_blank" rel="noopener">Preencher cadastro de afiliado</a>
+<p class="note">Não pedimos CPF nem chave Pix no formulário — só depois da aprovação.</p>
 </div></section>
 </main>
 <footer class="footer"><div class="wrap">
 <p><a href="./">Início</a> · <a href="./#amostras">Amostra gratuita</a> · <a href="./#trilhas">Trilhas e preços</a> · <a href="./#termos">Termos de Pré-venda</a> · <a href="./#privacidade">Aviso de Privacidade</a></p>
 <p class="small">Mar e Terra Concursos — material independente pré-edital, sem vínculo oficial com Petrobras ou Transpetro.</p>
 </div></footer>
-<script>
-document.getElementById('form-afiliado').addEventListener('submit',function(ev){
-  ev.preventDefault();
-  var nome=document.getElementById('nome').value.trim();
-  var email=document.getElementById('email').value.trim();
-  var canal=document.getElementById('canal').value.trim();
-  var publico=document.getElementById('publico').value.trim();
-  var assunto=encodeURIComponent('Cadastro de afiliado — '+nome);
-  var corpo=encodeURIComponent('Nome completo: '+nome+'\nE-mail: '+email+'\nCanais de divulgação: '+canal+'\nPúblico: '+publico+'\n\nDeclaro que li e aceito as regras do programa de afiliados (25% após reserva fiscal = 18,75% do líquido, #publi obrigatório, sem promessa de aprovação, sem auto-compra).');
-  location.href='mailto:diogobp.eng.civil@gmail.com?subject='+assunto+'&body='+corpo;
-});
-</script>
 </body>
 </html>
